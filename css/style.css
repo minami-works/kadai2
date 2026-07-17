@@ -64,10 +64,12 @@ footer {
 #main h1 {
   margin: 0 0 30px 0;
   padding: 35px 0 35px 65px;
-  background-image: url(../images/bg_h1_head.png),
-    url(../images/bg_h1_bottom.png);
+  background-image:
+    url(../images/bg_h1_head.png), url(../images/bg_h1_bottom.png);
   background-repeat: no-repeat, no-repeat;
-  background-position: left top, left bottom;
+  background-position:
+    left top,
+    left bottom;
   font-size: 156.25%;
 }
 #concept #nav_concept a,
@@ -103,12 +105,12 @@ nav ul li a:hover {
 /* 「結婚式場のコンセプト」ページ ここまで↑ */
 
 /* 「プランのご案内」ページ ここから↓ */
-/* table thead tr th {
-	background-color: #eee8cc;
+table thead tr th {
+  background-color: #eee8cc;
 }
 table tbody tr:nth-child(odd) {
-	background-color: #ffffff;
-} */
+  background-color: #ffffff;
+}
 /* 「プランのご案内」ページ ここまで↑ */
 
 /* 「ブライダルフェア」ページ ここから↓ */
